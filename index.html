@@ -39,7 +39,7 @@ b.t{color:var(--teal-d)} b.g{color:var(--goldtx)} b.o{color:var(--org)}
 .top .wrap{padding-top:max(14px,env(safe-area-inset-top));padding-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .top .wrap span{font-weight:700;font-size:.95rem}
 .badge{border:2px solid #fff;border-radius:8px;padding:2px 10px;font-weight:700;font-size:.9rem}
-.hero{padding-top:clamp(24px,6vw,48px);display:grid;gap:14px}
+.hero{padding-top:clamp(36px,7vw,64px);display:grid;gap:14px}
 .authors{font-size:.95rem;color:var(--mute)}
 .keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:8px}
 .key{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:12px 14px}
@@ -111,22 +111,9 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-si
 <div class="top"><div class="wrap"><span>IIM ATM 2026 · ICME</span><span class="badge">Poster CMS_094</span></div></div>
 
 <main class="wrap">
-<header class="hero">
-  <div class="eyebrow">NiTi-based shape memory alloys</div>
-  <h1>Low hysteresis without palladium</h1>
-  <p class="lead">Today's hot, low-hysteresis alloys need expensive Pd. We let a model search 5.4 million compositions, but only where it can be trusted, and found a Pd-free candidate.</p>
-  <p class="authors">Gokul M (Sri Krishna College of Engineering and Technology, Coimbatore) · K N S Pavan Kumar (DYSL-SM, Hyderabad)</p>
-  <div class="keys">
-    <div class="key"><div class="n" style="color:var(--teal)">447</div><div class="l">measured alloys the model learned from</div></div>
-    <div class="key"><div class="n" style="color:var(--goldtx)">~1 %</div><div class="l">of compositions where it can be trusted</div></div>
-    <div class="key"><div class="n" style="color:var(--ink)">0 % Pd</div><div class="l">candidate, predicted at the 25 K goal</div></div>
-    <div class="key"><div class="n" style="color:var(--hot)">3 min</div><div class="l">for a complete search</div></div>
-  </div>
-</header>
-
-<section id="funnel">
-  <div class="eyebrow">Step by step</div>
-  <h2>Watch the model search</h2>
+<section id="funnel" style="padding-top:clamp(20px,5vw,40px)">
+  <div class="eyebrow">Low hysteresis without palladium · NiTi shape memory alloys</div>
+  <h1>Watch the model search</h1>
   <p class="lead">Every dot is a possible alloy. Each filter removes the ones that fail it.</p>
   <div class="grid2" style="margin-top:16px">
     <div>
@@ -140,6 +127,21 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-si
     </div>
   </div>
 </section>
+
+<header class="hero">
+  <div class="eyebrow">The story</div>
+  <h2>Low hysteresis without palladium</h2>
+  <p class="lead">Today's hot, low-hysteresis alloys need expensive Pd. We let a model search 5.4 million compositions, but only where it can be trusted, and found a Pd-free candidate.</p>
+  <p class="authors">Gokul M (Sri Krishna College of Engineering and Technology, Coimbatore) · K N S Pavan Kumar (DYSL-SM, Hyderabad)</p>
+  <div class="keys">
+    <div class="key"><div class="n" style="color:var(--teal)">447</div><div class="l">measured alloys the model learned from</div></div>
+    <div class="key"><div class="n" style="color:var(--goldtx)">~1 %</div><div class="l">of compositions where it can be trusted</div></div>
+    <div class="key"><div class="n" style="color:var(--ink)">0 % Pd</div><div class="l">candidate, predicted at the 25 K goal</div></div>
+    <div class="key"><div class="n" style="color:var(--hot)">3 min</div><div class="l">for a complete search</div></div>
+  </div>
+</header>
+
+
 
 <section id="trees">
   <div class="eyebrow">The trust check (filter 2)</div>
